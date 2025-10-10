@@ -2,7 +2,7 @@
 <h3 align="center">A passionate developer from Brazil 🇧🇷</h3>
 <h3 align="center"><strong>"Knowledge only makes sense if it is shared"</strong>— Some Mathematician.</h3>
 
-- 🔭 I’m currently working at **BK Bank**
+- 🔭 I’m currently working at **Axians**
 
 - 🌱 I’m currently studying  **Data structures and Algorithms**
 
