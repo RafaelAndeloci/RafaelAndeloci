@@ -4,7 +4,7 @@
 
 - 🔭 I’m currently working at **Axians**
 
-- 🌱 I’m currently studying  **Data structures and Algorithms** & **Image processing**
+- 🌱 I’m currently studying  **Data structures and Algorithms**
 
 - 📫 How to reach me **rafaelandeloci.dev@gmail.com**
 
