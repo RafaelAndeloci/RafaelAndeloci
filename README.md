@@ -8,8 +8,6 @@
 
 - 📫 How to reach me **rafaelandeloci.dev@gmail.com**
 
-- ⚡ Fun fact: My favourite game is OMORI
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/rafael-andeloci-18a902228" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rafael andeloci r. gonçalves" height="30" width="40" /></a>
