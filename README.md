@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Rafael Andeloci</h1>
 <h3 align="center">A passionate software engineer from Brazil 🇧🇷</h3>
-<h3 align="center"><strong>"Knowledge only makes sense if it is shared"</strong>— Some Mathematician.</h3>
+<h3 align="center"><strong>"Knowledge only makes sense if it is shared"</strong></h3>
 
 - 🔭 I’m currently working at **Axians**
 
